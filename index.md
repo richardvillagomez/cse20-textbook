@@ -11,4 +11,6 @@ short_title: "Home"
 :::{caution} WIP
 This textbook is a work in progress.
 :::
-The contents of this book are licensed for free consumption under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY NC-SA) license, and is largely built upon [_Introduction to Python Programming_](https://openstax.org/books/introduction-python-programming/pages/preface).
+The contents of this book are licensed for free consumption under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY NC-SA) license, and are largely built upon [_Introduction to Python Programming_](https://openstax.org/books/introduction-python-programming/pages/preface). 
+
+Written by [Richard Villagomez](https://campusdirectory.ucsc.edu/cd_detail?guid=G131261428). 
