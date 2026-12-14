@@ -1,9 +1,11 @@
 ---
-title: "Beginning Programming in Python"
+title: "CSE 20"
 short_title: "Home"
 ---
 
-🐌 Welcome to CSE 20 at UC Santa Cruz! This textbook is designed to supplement your experience in this class and help you build a strong foundation in programming using Python. 
+Welcome to CSE 20 at UC Santa Cruz! This textbook is designed to supplement your experience in this class and help you build a strong foundation in programming using Python. 
+
+Each page includes a link to an interactive Colab notebook containing the same content; refer to [Section 1.0](https://cse20-textbook.readthedocs.io/en/latest/1-0/) for more information on this.
 
 ```{tableofcontents}
 ```
