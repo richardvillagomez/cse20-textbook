@@ -1,6 +1,7 @@
 # See docs at: https://mystmd.org/guide/frontmatter
 version: 1
 project:
+  license: CC-BY-NC-ND-4.0
   id: 1c797e64-98ec-4a4b-aa2e-afbb897c6b46
   # title:
   # description:
