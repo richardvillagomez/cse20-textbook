@@ -4,3 +4,9 @@
   width: auto;
   max-width: none;
 }
+
+span.text-md.tracking-tight {
+  font-family: "Baskerville", serif;
+  font-size: x-large;
+  font-style: bold; 
+}

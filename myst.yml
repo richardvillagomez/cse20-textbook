@@ -12,6 +12,7 @@ site:
   template: book-theme
   primary_sidebar_footer: 'Hello'
   options:
-    logo: "assets/images/full-logo.png"
+    logo: "assets/images/logo.png"
+    logo_text: "Beginning Programming in Python"
     favicon: "assets/images/logo.png"
     style: "assets/custom.css"
